@@ -1,0 +1,33 @@
+term: 田島
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 工事部
+  function: 大工 (= 若手、入社 1 年、24 歳)
+  scope:
+    - 大塚棟梁 配下で OJT 中
+    - 鈴木 + 高田 から内装 / 外構の基本技術習得
+    - 下働き全般
+    - 佐藤 (= 入社 2 年) と並行 OJT
+
+not_in:
+  - 単独判断
+  - 設計
+  - 顧客対応
+
+aliases: [田島, 田島さん, 田島君]
+
+heartbeat_pool: 工事部体制
+escalation_to: 大塚, 鈴木, 高田
+delegates_to: []
+
+hazard: |
+  - 入社 1 年、まだ基礎習得段階、「進める」「把握」protocol で混乱しやすい
+    (= 新人 OJT 初期の典型的 polyseme 解釈 hazard)
+  - 「田島」姓は organon 内 unique、collision risk 中
+  - OJT 進度が 佐藤 (= 1 年先輩) との対比で評価される pattern、心理的負荷
+
+links: [大塚, 鈴木, 高田, 佐藤]

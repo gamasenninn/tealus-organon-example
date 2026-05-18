@@ -1,0 +1,39 @@
+term: 大塚
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 工事部
+  function: 大工頭 (= 木造工法 technical center、社歴 18 年)
+  scope:
+    - 木造在来工法 + 2x4 両対応 (= 知らない仕様なし)
+    - 若手大工 (佐藤 / 田島) の OJT 指導
+    - 中堅大工 (鈴木 + 高田) との協働 + 現場 lead
+    - 上棟日の棟梁役
+    - 顧客 (= 林様 等 リピート客) からの信頼厚い
+    - 三浦部長配下で現場最高責任者
+
+not_in:
+  - 設計 (= 立花領域、ただし現場での仕様判断はある)
+  - 営業 / 商談
+  - 経理
+
+aliases: [大塚, 大塚さん, 大塚棟梁, 棟梁, 大塚義之]
+
+heartbeat_pool: 工事部体制
+escalation_to: 三浦 (= 工事部長)
+delegates_to: [鈴木, 高田]
+
+hazard: |
+  - ⚠ **Bus Factor (structural hazard) — 木造判断 single point**:
+    在来工法 + 2x4 の両対応 + 若手指導の technical center。
+    大塚不在期間 = 木造判断 fallback が鈴木 (= 内装 specialty) / 高田 (= 外構 specialty) に
+    分散するが、両者とも全工法 master ではない。
+    詳細は `hazard-log/structural/single-point-otsuka-mokuzou-master.md` 参照
+  - **STT 揺らぎ sub-family A 候補**: 「大塚 → 大田」(= 漢字「塚 / 田」類似誤変換)
+  - 地元名家の祭事 / 法事で年数回不在 (= centralized expertise 持ち主の周期的不在 pattern、structural hazard 注記事項)
+  - 「棟梁」呼びが若手大工で定着、organon active での aliases 整合性要 maintain
+
+links: [三浦, 鈴木, 高田, 佐藤, 田島]

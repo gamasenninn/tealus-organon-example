@@ -1,0 +1,38 @@
+term: 立花
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 設計部
+  function: 設計部長 (= 一級建築士、社歴 25 年)
+  scope:
+    - 注文住宅 + 公共物件の設計責任者
+    - 顧客との初期打合せ → 設計図 → 確認申請まで
+    - 中島 設計士の指導
+    - 公共物件の入札書類作成 (= 社長と協働)
+    - 工事部長 三浦 との設計-現場連携
+
+not_in:
+  - 現場大工作業
+  - 営業 (= 古川領域、ただし設計打合せで顧客対応はある)
+  - 経理
+
+aliases: [立花, 立花健一, 立花部長, 立花設計部長]
+
+heartbeat_pool: null
+escalation_to: 青木建夫 (= 社長)
+delegates_to: [中島]
+
+hazard: |
+  - ⚠ **Bus Factor (structural hazard) — 一級建築士 single point**:
+    社内に一級建築士は立花 1 人。公共物件は一級建築士の常駐が法令要件のため、
+    立花不在期間 = 公共物件受注不能。中島は二級建築士で代替不可。
+    詳細は `hazard-log/structural/single-point-tachibana-class-1-architect.md` 参照
+  - **STT 揺らぎ sub-family C 候補** (= 役職呼び + 個人名の音節塊全体置換):
+    「立花設計部長」 7 音節が「タチコシ」「ダチコー」等の合成全体置換に揺らぐ可能性
+  - **whisper-prior cross-axis cascade 候補** (= 人物 → 取引先 namespace 誤推論):
+    「立花さん」が「立花建設」(= 取引先風の捏造法人名) に prior overlay で誤推論される
+
+links: [青木建夫, 中島, 三浦, 古川]

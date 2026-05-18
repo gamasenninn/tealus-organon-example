@@ -1,0 +1,33 @@
+term: 北関東木材
+kind: organization
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+vendor_class: vendor
+
+affiliation:
+  industry: 木材調達 (= 在来工法用構造材 + 仕上げ材)
+  scope:
+    - 青木建築の木材調達 70% シェア (= 主要 vendor)
+    - 月締め取引、平均月額 200-300 万円
+    - 内田部材調達との 14 年取引履歴
+    - 上棟日の構造材直送 (= プレカット込)
+
+not_in:
+  - role
+  - customer
+  - peer
+
+aliases: [北関東木材, 北関東木材さん]
+
+relationship: 主要 vendor (= strategic、長期取引、価格交渉余地は限定的だが安定供給力)
+escalation_to: 内田 (= 主窓口)、三浦 (= 発注 timing)、青木建夫 (= 大型契約時)
+
+hazard: |
+  - vendor single point hazard candidate (= 北関東木材廃業 / 値上げ時の代替先準備不在)
+  - **whisper-prior cross-axis cascade** 起こりやすい organization (= 取引先名 prior overlay の対象)
+    特に「北関東 + 木材」の compound term が STT で揺らぐ pattern 注意
+  - vendor_class が strategic な主要取引先で、廃業 / 値上げ時の代替先準備不在 = 一般的な vendor single point hazard pattern
+
+links: [内田, 三浦, 青木建夫]

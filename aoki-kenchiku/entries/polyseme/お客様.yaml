@@ -1,0 +1,34 @@
+term: お客様
+kind: polyseme
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase)
+
+semantic_axis: 来訪者の typology
+
+meanings:
+  - context: リピート客
+    meaning: 過去発注済 + 信頼関係厚い顧客 (= 林様 等)
+    handling: VIP 対応、古川営業 + 必要に応じ社長同席
+    example: 「お客様 (= 林様) お見えになりました」
+
+  - context: 新規商談中
+    meaning: 商談 pipeline 中の顧客 (= 川口様 等)
+    handling: 古川営業対応、設計部立花同席
+    example: 「お客様 (= 川口様) お打合せです」
+
+  - context: 飛び込み / 見学
+    meaning: 初期接触のみ、商談化未定
+    handling: 受付 山田 一次対応、必要なら古川経由
+
+  - context: 紹介客
+    meaning: 既存顧客紹介経由 (= 林様 → 川口様 等)
+    handling: 紹介元との関係性考慮、優先度高
+
+hazard: |
+  - 識別子なしの「お客様」発火で
+    リピート vs 新規 vs 紹介 の取り違え事故 (= 接客 quality 低下)
+  - 識別子 (= 林様 / 川口様 等) 付帯を発話側に protocol 化推奨
+  - 受付 山田 から営業 古川 への取り次ぎ pattern で誤判断 surface しやすい
+
+links: [林様, 川口様, 古川, 山田]

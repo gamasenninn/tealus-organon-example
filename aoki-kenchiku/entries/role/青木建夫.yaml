@@ -1,0 +1,35 @@
+term: 青木建夫
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 経営層 / 社長
+  function: 社長 (= 2 代目、創業 31 年目)
+  scope:
+    - 経営最終判断 (= 年商 8 億規模の方針決定)
+    - 公共物件入札判断
+    - 大型物件商談同席 (= 注文住宅 2,500 万円超 + 公共物件)
+    - 設計部長 立花 / 工事部長 三浦 への日常権限委任
+    - 週 1 回現場巡回
+
+not_in:
+  - 設計実務
+  - 現場大工作業
+  - 経理実務 (= 専務 青木和子 領域)
+
+aliases: [青木建夫, 青木社長, 社長]
+
+heartbeat_pool: null
+escalation_to: null   # 経営層最上位
+delegates_to: [立花, 三浦]
+
+hazard: |
+  - 2 代目で創業者 (= 父 青木武雄、5 年前死去) からの継承、ご隠居期に入りつつあり
+    日常判断は 立花 + 三浦 にほぼ委任、近年「青木社長は何やってるか分からない」と
+    若手大工が言う場面が trace で観測 (= observer position 軸の前駆 signal)
+  - 公共物件入札は青木社長 + 立花 一級建築士の 2 人体制が必須 = double single point
+  - 親子継承で「青木」姓が複数 (= 社長 + 専務、ファミリービジネス境界)
+
+links: [青木和子, 立花, 三浦, 大塚]

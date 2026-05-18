@@ -1,0 +1,32 @@
+term: 横田建材
+kind: organization
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+vendor_class: vendor
+
+affiliation:
+  industry: 建材 + 金物
+  scope:
+    - 青木建築の建材 + 金物調達 60% シェア
+    - 月締め取引、平均月額 80-120 万円
+    - 内田部材調達との取引
+
+not_in:
+  - role
+  - customer
+  - peer
+
+aliases: [横田建材, 横田建材さん, 横田]   # 「横田」単独呼びは人物 vs 法人混同 hazard 候補
+
+relationship: 第 2 vendor、北関東木材に次ぐ
+escalation_to: 内田
+
+hazard: |
+  - **person ↔ organization 混同 hazard** (= 個人姓と類似する取引先名の典型例):
+    「横田」単独呼びで人物と勘違いされる pattern 高確率。
+    aliases には「横田」明示登録、organon 内で role/横田.yaml が surface した時は要 Q0 確認
+  - 業界中で「横田」姓は頻出 = 個人姓 collision 高
+
+links: [内田]

@@ -1,0 +1,31 @@
+term: 中島
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 設計部
+  function: 設計士 (= 二級建築士、社歴 8 年)
+  scope:
+    - リフォーム + 注文住宅の補助設計
+    - 立花部長の指導下で経験積み
+    - 顧客打合せ同席 (= 立花 + 古川 と協働)
+    - 確認申請書類補助
+
+not_in:
+  - 公共物件設計責任 (= 一級建築士 立花のみ可能、法令要件)
+  - 現場大工作業
+  - 営業
+
+aliases: [中島, 中島さん, 中島設計士]
+
+heartbeat_pool: null
+escalation_to: 立花
+delegates_to: []
+
+hazard: |
+  - 二級建築士のため公共物件設計責任不可 = 立花 Bus Factor 緩和には不十分
+  - 「中島」姓は organon 内 unique だが、業界で頻出姓 = 引取先 / 顧客に同姓がいると collision risk
+
+links: [立花]

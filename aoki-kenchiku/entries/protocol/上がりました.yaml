@@ -1,0 +1,24 @@
+term: 上がりました
+kind: protocol
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase、業界特有 protocol)
+
+usage_pattern: |
+  工程完了 protocol。「[物件 / 工程] 上がりました」で完了報告。
+  「上がる」「上がりました」「上げます」の活用形で時系列展開。
+
+typical_dialogue: |
+  「林様増築、外構 上がりました」 (= 現場 → 三浦)
+  「了解、写真撮って共有してください」
+  「川口様、確認申請 上がります、来週」 (= 立花 → 古川)
+
+semantic_axis: 工程の deliverable confirmation
+
+hazard: |
+  - 「上がる」polyseme: 完了 vs 提出 vs 提示 の境界曖昧化
+  - 写真共有 + 関係者確認 の completion_protocol が欠落しがち
+    (= 進める polyseme と同型 hazard、状態遷移定義の不在)
+  - 設計部 (= 立花 + 中島) と工事部 (= 三浦 + 大塚 +大工) で使い方の trace pattern 異なる
+
+links: [進める, 取れますか]

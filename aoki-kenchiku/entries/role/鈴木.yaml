@@ -1,0 +1,33 @@
+term: 鈴木
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 工事部
+  function: 大工 (= 中堅、内装 specialty、社歴 12 年)
+  scope:
+    - 内装仕上げ (= フローリング / 建具 / 造作家具)
+    - 若手大工 (佐藤 + 田島) の現場 OJT 補助
+    - 大塚棟梁 配下で内装工程責任
+    - リフォーム案件で specialty 集中発揮
+
+not_in:
+  - 設計
+  - 外構 (= 高田 specialty)
+  - 営業
+
+aliases: [鈴木, 鈴木さん]
+
+heartbeat_pool: 工事部体制
+escalation_to: 大塚
+delegates_to: []
+
+hazard: |
+  - 「鈴木」姓は日本最頻出姓 = 顧客 / 取引先に同姓多数の collision risk 高
+    (= 高頻出姓は organization namespace との cross collision risk が常に存在)
+  - 内装 specialty への過度集中で、新築初期工程 (= 基礎 + 躯体) の若手 OJT に
+    時間割けない時期あり = 木造判断の Bus Factor 緩和能力に限界
+
+links: [大塚, 高田, 佐藤, 田島]

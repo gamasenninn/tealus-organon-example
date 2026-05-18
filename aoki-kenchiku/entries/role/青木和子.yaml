@@ -1,0 +1,35 @@
+term: 青木和子
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 経営層 / 専務
+  function: 専務 (= 経理 + 総務統括、社長配偶者)
+  scope:
+    - 給与計算 + 振込
+    - 確定申告 (= 税理士 河野 と協働)
+    - パート / 契約スタッフ労務管理
+    - 顧客請求書発行
+    - 事務 山田 の指導
+
+not_in:
+  - 設計
+  - 現場
+  - 営業 (= 過去 10 年前は営業も担当、現在は古川領域、stale roster designation hazard 候補)
+
+aliases: [青木和子, 青木専務, 専務, 奥さん]
+
+heartbeat_pool: null
+escalation_to: 青木建夫 (= 社長)
+delegates_to: [山田]
+
+hazard: |
+  - **stale role designation** (= `hazard-log/meta/stale-role-designation-in-roster.md` 軸): 旧名簿で「専務 青木和子 = 営業担当」
+    表記が残っているケースあり (= 10 年前まで実際に営業担当だった)
+  - 「奥さん」呼称が現場で定着、敬称 / 役職呼びの境界曖昧
+  - 経理 single point の構造的脆弱性 (= structural hazard 候補、ただし山田 + 河野で部分緩和)
+  - 創業者の長男 (青木建夫) の配偶者で、ファミリー判断と業務判断の境界が情緒的
+
+links: [青木建夫, 山田, 河野]

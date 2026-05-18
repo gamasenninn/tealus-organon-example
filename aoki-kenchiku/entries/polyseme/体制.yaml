@@ -1,0 +1,31 @@
+term: 体制
+kind: polyseme
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase)
+
+semantic_axis: heartbeat pool のメンバー数 + 部門分類
+
+meanings:
+  - context: 朝礼宣言
+    meaning: 名簿上の N 名 (= 静的 declared)
+    example: 「工事部 6 名体制」「設計部 2 名体制」
+
+  - context: 現場 dynamic
+    meaning: 実稼働の N 名 (= 動的 actual)
+    example: 「現場 3 人体制」(= 大塚 + 鈴木 + 高田 で動く)
+
+transceiver_to_morning_reverse_loop:
+  required: true
+  description: |
+    現場で member 状態変化 (= 病院 / 休憩 / 早退 / 来客対応) があれば
+    朝礼宣言値を dashboard で更新する逆流が必要。
+    青木建築では終礼でこれを回収する想定。
+
+hazard: |
+  - 朝礼宣言と現場稼働の差分が時間内 visible でない
+  - 上棟日 / 引渡し日のような特別日では「3 人体制」とイベント名がセットで言及される
+    pattern (= イベント駆動の「N 人体制」発火 = organic な特別日 signature)
+  - 終礼ルームで B 区分逆流が自動化される運用 pattern を初期から想定 (= dashboard 同期不能 hazard の structural 対応)
+
+links: [取れますか, 進める, 把握]

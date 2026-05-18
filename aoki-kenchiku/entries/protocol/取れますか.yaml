@@ -1,0 +1,22 @@
+term: 取れますか?
+kind: protocol
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase、典型的なトランシーバー無線 protocol)
+
+usage_pattern: |
+  トランシーバー 呼び出し prologue。
+  「[対象]、取れますか?」 → 対象が応答すれば prototocol session 開始。
+
+typical_dialogue: |
+  「大塚棟梁、取れますか?」
+  「はい、取れます」
+  「次工程について確認したいです」
+  「了解、今動けます」
+
+hazard: |
+  - 沈黙応答 = 不在判定 protocol 必要、応答なしのフェードアウトが「未解決問題」の signature
+  - 役職呼び (= 立花部長 / 三浦部長 / 大塚棟梁) vs 個人名呼び の使い分け不安定
+  - 同一会話内で複数 referent が出る pattern (= 1 発話で同一姓が異なる referent (人物 / 配下集団 / 配下個人) で発火)
+
+links: [体制, 進める, 把握]

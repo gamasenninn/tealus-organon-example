@@ -1,0 +1,25 @@
+term: 把握
+kind: polyseme
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase)
+
+semantic_axis: 情報を引き受けて即応可能状態にする
+
+meanings:
+  - context: 朝礼 / 終礼 context
+    meaning: 「読んでおく / 認識する」 (= 受動的 cognition)
+    example: 「明日の上棟、把握しておいてください」
+    typical_speaker: 社長 / 部長
+
+  - context: 現場 context
+    meaning: 「動ける状態で待機」 (= 能動的 readiness)
+    example: 「川口様の打合せ来週です、把握しておいて」 (= 古川 → 立花)
+    typical_speaker: リーダー間
+
+hazard: |
+  - 朝礼派 / 現場派の意味解釈ズレ
+  - 新人 (= 佐藤 / 田島) が「読むだけ」で動かない → 怒られる pattern 多発
+  - 入社教育の 1 ページ目に置く candidate
+
+links: [進める, 体制, 取れますか]

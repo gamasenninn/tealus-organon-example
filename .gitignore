@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (= 将来の linter MVP 連携想定)
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Node (= 将来の docs / site 連携想定)
+node_modules/
+.next/
+dist/
+build/

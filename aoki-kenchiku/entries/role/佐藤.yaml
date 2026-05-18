@@ -1,0 +1,33 @@
+term: 佐藤
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 工事部
+  function: 大工 (= 若手、入社 2 年、26 歳)
+  scope:
+    - 大塚棟梁 配下で OJT 中
+    - 鈴木 + 高田 から内装 / 外構の基本技術習得
+    - 下働き全般 (= 道具運び + 養生 + 清掃 + 部材移動)
+    - 上棟日の手元
+
+not_in:
+  - 単独判断 (= まだ OJT 段階)
+  - 設計
+  - 顧客対応 (= 養生説明等は別)
+
+aliases: [佐藤, 佐藤さん, 佐藤君]
+
+heartbeat_pool: 工事部体制
+escalation_to: 大塚 (= 棟梁)、鈴木 / 高田 (= OJT 担当)
+delegates_to: []
+
+hazard: |
+  - 「佐藤」姓は日本第 2 頻出姓 (鈴木の次) = 顧客 / 取引先に同姓多数の collision risk 高
+  - 入社 2 年で技術蓄積中、判断 protocol 未確立 (= `polyseme/進める.yaml` hazard と同型、完了報告 protocol が trace に乗りにくい)
+  - 若手 2 名 (佐藤 + 田島) の指導は 大塚 + 鈴木 + 高田 で分散、ただし
+    大塚 OJT 時間制約 issue (= structural hazard candidate)
+
+links: [大塚, 鈴木, 高田, 田島]

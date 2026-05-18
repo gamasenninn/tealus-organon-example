@@ -1,0 +1,44 @@
+term: 進める
+kind: polyseme
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase、典型的な「状態遷移 polyseme」)
+
+semantic_axis: 状態遷移を引き起こす意思決定 / 実行
+
+meanings:
+  - context: 営業 / 商談 context
+    meaning: 「契約に向けて状態を 1 段進める」
+    example: 「川口様の打合せ、次回見積もり提示で進めて」
+    completion_protocol_required:
+      - 誰が (= 担当者明示)
+      - いつまでに (= 期限明示)
+      - どの状態へ (= 目標状態明示)
+
+  - context: 設計 context
+    meaning: 「設計工程を 1 段進める (= 基本設計 → 実施設計 等)」
+    example: 「林様増築、実施設計まで進めてください」
+    completion_protocol_required:
+      - 進めた後の deliverable (= 図面 / 確認申請書類等)
+      - レビュー担当 (= 立花 / 三浦)
+
+  - context: 現場 context
+    meaning: 「工程を 1 段進める (= 基礎 → 上棟 → 屋根 → 内装 等)」
+    example: 「明日上棟に進めます」
+    completion_protocol_required:
+      - 完了基準
+      - 次工程への引き継ぎ
+
+  - context: 発注 / 部材調達 context
+    meaning: 「発注処理を進める」
+    example: 「北関東木材へ発注進めて」
+    completion_protocol_required:
+      - 発注書発行
+      - 納期確認
+
+hazard: |
+  - 完了プロトコル欠落で「進めた」と「完了した」の境界が曖昧化、状態遷移 trace 不能
+  - 特に若手大工 (= 佐藤 / 田島) が「進める」を「とりあえずやる」と解釈する OJT 初期混乱多発
+  - 業界特有: 設計 → 現場 → 引渡し の長 lifecycle で「進める」発火回数多、protocol 強制必要
+
+links: [把握, 体制, 取れますか]

@@ -1,0 +1,27 @@
+term: 現場
+kind: polyseme
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase、業界特有 polyseme)
+
+semantic_axis: location vs status
+
+meanings:
+  - context: 場所論 (= location)
+    meaning: 物理的な施工現場 (= 「林様邸新築現場」「川口様増築現場」等の建築場所)
+    example: 「現場、移動します」「現場で 10 時集合」
+
+  - context: 工程状態 (= status)
+    meaning: 「設計後・引渡し前の状態」(= 工事中フェーズ)
+    example: 「川口様、現場入り来月です」(= 着工が来月の意味)
+
+  - context: 組織分類 (= 設計 vs 現場)
+    meaning: 工事部 = 「現場」、設計部 = 「設計」 の意味分け
+    example: 「現場の三浦さんから連絡」(= 工事部長 三浦)
+
+hazard: |
+  - 場所論 vs status vs 組織分類 の 3 義性、文脈依存大
+  - 「現場、取れますか?」発話で誰を呼んでいるか不明 (= 工事部全員 or 特定現場担当)
+  - 設計 vs 現場の境界を意識せず使う若手 (= 佐藤 / 田島) の混乱例多発
+
+links: [体制, 取れますか, 設計-現場]

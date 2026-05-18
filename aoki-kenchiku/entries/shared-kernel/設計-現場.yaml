@@ -1,0 +1,28 @@
+term: 設計-現場
+kind: shared-kernel
+status: confirmed
+schema_version: v0.1
+source: 青木建築 bootstrap session (= fictional showcase、典型的な「部門境界 + 場所論」shared-kernel)
+
+participants:
+  - 設計部 (= 立花 + 中島)
+  - 工事部 (= 三浦 + 大塚 + 鈴木 + 高田 + 佐藤 + 田島)
+
+semantic_axis: 部門境界 + 場所論
+
+shared_understanding: |
+  「設計」 = 事務所内、図面 / CAD / 打合せ
+  「現場」 = 施工現場、物理大工作業
+  両者の境界は明確だが、立花部長は週次で現場立会い (= 設計-現場の橋渡し)
+
+interaction_pattern: |
+  - 設計図 → 現場大工への引き渡し (= 立花 → 三浦)
+  - 現場での仕様変更 → 設計再確認 (= 三浦 → 立花)
+  - 上棟日は両部門合同 (= organic な特別日)
+
+hazard: |
+  - 部門境界跨ぎの発火パターン (= 「現場の問題を設計に上げる」protocol が trace に乗らない)
+  - 上棟日のような特別日では両部門合同で発火、context が overflow しやすい
+  - 「現場」polyseme との交差 (= location vs 組織分類)
+
+links: [現場, 体制, 取れますか, 進める]

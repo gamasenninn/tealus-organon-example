@@ -1,0 +1,34 @@
+term: 古川
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 営業
+  function: 営業 (= 顧客窓口、社歴 15 年)
+  scope:
+    - 初期問合せ → 商談 → 契約まで (= 注文住宅 + リフォーム両対応)
+    - リピート客の関係維持 (= 林様 等 過去顧客)
+    - 設計部長 立花 + 設計士 中島 と協働で見積もり作成
+    - 顧客紹介ネットワーク (= 林様 → 川口様 等の紹介経路管理)
+    - 公共物件入札は対応せず (= 社長 + 立花領域)
+
+not_in:
+  - 設計実務
+  - 現場大工作業
+  - 経理 / 振込
+
+aliases: [古川, 古川さん, 古川営業]
+
+heartbeat_pool: null
+escalation_to: 青木建夫 (= 社長、大型物件商談時)
+delegates_to: [池田]   # パート営業補助
+
+hazard: |
+  - 営業 single point (= 青木和子が 10 年前まで営業兼務、現在は古川 1 人体制)
+    structural hazard candidate、特にリピート客の関係性継承が古川退職時に断絶 risk
+  - 「古川」姓は organon 内 unique、collision risk 低
+  - 「進める」「把握」polyseme の発火頻度高 (= 商談プロセスで多用)
+
+links: [青木建夫, 立花, 中島, 池田, 林様, 川口様]

@@ -1,0 +1,33 @@
+term: 高田
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 工事部
+  function: 大工 (= 中堅、外構 specialty、社歴 10 年)
+  scope:
+    - 外構工事 (= デッキ / フェンス / 玄関アプローチ / カーポート)
+    - 屋根仕舞い + 雨樋 (= 一次防水関連)
+    - 大塚棟梁 配下
+    - 上棟日の屋根工程
+
+not_in:
+  - 設計
+  - 内装 (= 鈴木 specialty)
+  - 営業
+
+aliases: [高田, 高田さん]
+
+heartbeat_pool: 工事部体制
+escalation_to: 大塚
+delegates_to: []
+
+hazard: |
+  - 「高田」姓は organon 内 unique、ただし「高田馬場」「高田 (姓)」一般姓で
+    collision risk 中
+  - 外構 specialty + 屋根工程 のため雨天で作業停滞影響大 = 季節 dependency
+  - 若手 OJT 余裕に限界
+
+links: [大塚, 鈴木]

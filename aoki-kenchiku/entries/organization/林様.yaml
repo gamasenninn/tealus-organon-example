@@ -1,0 +1,32 @@
+term: 林様
+kind: organization
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+vendor_class: customer
+
+affiliation:
+  industry: 個人顧客 (= 注文住宅 + 増築リピート、過去 3 件発注)
+  scope:
+    - 新築 1 件 (= 15 年前完工)
+    - 増築 2 件 (= 5 年前 / 2 年前完工)
+    - 紹介経由顧客 (= 川口様等への紹介経路)
+    - 古川営業との関係維持厚い (= 15 年来の信頼関係)
+
+not_in:
+  - role (= 法人 / 個人顧客、社内人物ではない)
+
+aliases: [林様, 林さん, 林リピート様]
+
+relationship: VIP リピート顧客 (= 古川営業との personal connection 由来、紹介ネットワークの hub)
+escalation_to: 古川 (= 主担当)、青木建夫 (= 大型案件時のみ)
+
+hazard: |
+  - 「林」姓は高頻出姓で、業界 / 業種を問わず複数 surface する collision risk が常にある
+    organon 内 unique 性は context で identify 必須
+  - 紹介経由顧客の chain (= 林様 → 川口様 → ...) が古川営業の personal network 依存、
+    structural hazard candidate (= 古川退職時の関係性継承)
+  - 増築は大塚棟梁との信頼関係も厚い (= 木造工法 specialty)
+
+links: [古川, 大塚, 川口様]

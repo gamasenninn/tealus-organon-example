@@ -1,0 +1,35 @@
+term: 内田
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 部材調達
+  function: 部材調達 (= 取引先窓口、社歴 14 年)
+  scope:
+    - 取引先 10-15 社との発注 + 納期調整 (= 北関東木材 / 横田建材 / 緑山設備 等)
+    - 工事部長 三浦 と協働で発注 timing 判断
+    - 月末締めの伝票処理 (= 専務 青木和子 + 税理士 河野 と連携)
+    - パート 倉庫管理 西原 への指示
+    - 価格交渉 + コスト管理
+
+not_in:
+  - 設計
+  - 現場大工作業
+  - 顧客対応
+
+aliases: [内田, 内田さん]
+
+heartbeat_pool: null
+escalation_to: 三浦 (= 発注判断時)、青木和子 (= 経理連携時)
+delegates_to: [西原]
+
+hazard: |
+  - 取引先 windows single point、内田不在期間 = 発注 + 価格交渉 stuck
+  - **whisper-prior cross-axis cascade 候補**: 取引先 organization namespace との
+    cross 発火多数で「内田 → 内田建材」等の人物 → 法人誤推論が surface しやすい
+    (= `hazard-log/meta/whisper-prior-misinference-to-vendor.md` の cross-axis cascade 軸)
+  - 「内田」姓は organon 内 unique、業界中頻度
+
+links: [三浦, 青木和子, 西原, 北関東木材, 横田建材, 緑山設備, 河野]

@@ -1,0 +1,31 @@
+term: 緑山設備
+kind: organization
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+vendor_class: vendor
+
+affiliation:
+  industry: 給排水・電気設備工事 (= 下請)
+  scope:
+    - 青木建築の設備工事ほぼ 100% 委託 (= 専属下請に近い)
+    - 月締め取引
+    - 内田 + 三浦 と連携、現場工程に合わせ稼働
+
+not_in:
+  - role
+  - customer
+  - peer
+
+aliases: [緑山設備, 緑山設備さん, 緑山]
+
+relationship: 専属下請 vendor (= dependency 高)
+escalation_to: 内田 (= 発注)、三浦 (= 現場工程連携)
+
+hazard: |
+  - 専属下請 dependency hazard = 緑山設備廃業 / トラブル時の代替不在
+  - 「緑山」姓 / 地名連想で whisper-prior cross-axis cascade 候補
+  - 設備工事は新築・リフォーム両方で必須、緑山不在 = 工程全停止 risk
+
+links: [内田, 三浦]

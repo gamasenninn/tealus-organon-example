@@ -1,0 +1,31 @@
+term: 川口様
+kind: organization
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+vendor_class: customer
+
+affiliation:
+  industry: 個人顧客 (= 新規、注文住宅商談中)
+  scope:
+    - 林様からの紹介経路で初期接触 (= 3 ヶ月前)
+    - 注文住宅 建坪 38 坪、想定価格 3,000 万円規模
+    - 設計初期打合せ 2 回完了、立花 + 古川 同席
+    - 着工は 2 ヶ月後想定
+
+not_in:
+  - role
+
+aliases: [川口様, 川口さん]
+
+relationship: 林様 紹介客 (= 親類筋)、現在商談中の主要 pipeline 案件
+escalation_to: 古川 (= 主担当)、立花 (= 設計打合せ時)
+
+hazard: |
+  - 紹介経路 (= 林様) と verbatim 連結すべき (= example 内 distinct person 連結 hazard 候補、
+    「林様の親類」と「川口様」を case 内連結する際の誤推論注意)
+  - 商談中 status、契約確定までは「進める」polyseme での状態遷移 trace 必須
+  - 「川口」姓は organon 内 unique、業界中頻度
+
+links: [林様, 古川, 立花]

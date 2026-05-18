@@ -1,0 +1,33 @@
+term: 山田
+kind: role
+status: confirmed
+schema_version: v0.5
+source: 青木建築 bootstrap session (= fictional showcase)
+
+affiliation:
+  department: 事務
+  function: 事務 (= 経理補助 + 受付 + 電話対応、35 歳)
+  scope:
+    - 専務 青木和子 配下、経理補助 + 給与計算サポート
+    - 来客 / 電話一次対応
+    - 顧客 / 取引先からの伝言メモ整理
+    - 朝礼 / 終礼の議事録メモ取り
+
+not_in:
+  - 設計 / 現場
+  - 営業判断
+  - 経理最終承認 (= 青木和子領域)
+
+aliases: [山田, 山田さん, 山田事務]
+
+heartbeat_pool: null
+escalation_to: 青木和子
+delegates_to: []
+
+hazard: |
+  - 「山田」姓は日本第 3 頻出姓 (鈴木・佐藤に次ぐ) = 最大 collision risk
+    organon 内 unique でも顧客 / 取引先に複数 surface 確実
+  - フロント司令塔的位置の **小規模版** (= 副店長 / フロント責任者 role のような独立権限はないが、来客 / 電話 トラフィックの hub)
+  - 経理補助が main、但し受付窓口で「営業の人」と混同される pattern あり
+
+links: [青木和子, 古川]
